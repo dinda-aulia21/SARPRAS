@@ -25,7 +25,9 @@
                     <h1>Sistem Informasi Inventaris<br>Sarana dan Prasarana<br><span>Yayasan Raudhah Syarifah</span></h1>
                     <p class="hero-description">Memudahkan pengelolaan data inventaris sarana dan prasarana secara cepat, akurat, dan terintegrasi.</p>
                 </div>
-                <div class="hero-image" role="img" aria-label="Gedung sekolah Yayasan Raudhah Syarifah"></div>
+                <div class="hero-image">
+                    <img src="{{ asset('images/foto sejarah sekolah.jpeg') }}" alt="Gedung sekolah Yayasan Raudhah Syarifah">
+                </div>
             </section>
 
             <section class="feature-section" id="fitur" aria-labelledby="feature-title">
